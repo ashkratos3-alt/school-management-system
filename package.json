@@ -4,8 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "postinstall": "prisma generate",
     "build": "prisma generate && next build",
     "start": "next start",
+    "preview": "npm run build && next start",
     "lint": "eslint"
   },
   "dependencies": {
